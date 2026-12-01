@@ -183,7 +183,7 @@ Existem **49 cenários JUnit** em três classes: `ServicoLojaTest` (regras de ve
 | [Uso de IA](docs/uso-de-ia.md) | Declaração de auxílio e tabela de interações significativas a revisar. |
 | [Roteiro da 1ª parcial](docs/apresentacao_parcial_12-11.md) | Apresentação de 12/11, com distribuição sugerida de 5 minutos. |
 | [Roteiro final](docs/apresentacao_final_08-12.md) | Apresentação de 08/12, com demonstração e possíveis perguntas. |
-| [Slides da 1ª parcial](apresentacao_1a_parcial_12-11.pptx) | Apresentação editável (6 slides, roxo e rosa), acompanhada de roteiro. |
+| [Slides da 1ª parcial](apresentacao_1a_parcial_12-11.pptx) | Apresentação editável (6 slides, roxo e rosa), acompanhada de roteiro com a divisão entre os quatros integrantes. |
 | [Telas da interface](docs/telas/) | Capturas da interface gráfica com dados de demonstração. |
 | [Guia IntelliJ/GitHub](docs/guia-intellij-github.md) | Importação no Windows, testes, colaboração e push. |
 | [Evidência de mutações](docs/evidencias-mutacoes-local.txt) | Dois defeitos introduzidos em cópia temporária, detectados pelos testes e restaurados. |
