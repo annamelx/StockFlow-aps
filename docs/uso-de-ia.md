@@ -15,10 +15,3 @@
 
 > A tabela é um **rascunho baseado nesta conversa e nas atividades propostas**, não comprovação de revisão já feita pelas integrantes. Preencher data, trecho real discutido, decisão humana tomada e evidências (commits/prints) antes da entrega.
 
-## Registro de revisão crítica (preencher com resultados reais)
-
-- Proposta original/versão anterior: [descrever código e hash do commit].
-- Problema identificado: [explicar com exemplo de entrada].
-- Melhoria/refatoração: [indicar classes e métodos].
-- Teste antes e depois: [copiar resultado do comando e anexar screenshot].
-  
