@@ -23,11 +23,11 @@ final class FundoGradiente extends JPanel {
         }
         float raio = Math.max(w, h) * 0.55f;
         if (raio > 0) {
-            g2.setPaint(new RadialGradientPaint(new Point2D.Float(w * 0.85f, h * 0.1f), raio,
-                new float[]{0f, 1f}, new Color[]{new Color(0x25, 0x63, 0xEB, 90), new Color(0x25, 0x63, 0xEB, 0)}));
+            g2.setPaint(new RadialGradientPaint(new Point2D.Float(0, 0), raio * 0.8f,
+                new float[]{0f, 1f}, new Color[]{new Color(0xA8, 0x55, 0xF7, 70), new Color(0xA8, 0x55, 0xF7, 0)}));
             g2.fillRect(0, 0, w, h);
-            g2.setPaint(new RadialGradientPaint(new Point2D.Float(w * 0.1f, h * 0.95f), raio * 0.7f,
-                new float[]{0f, 1f}, new Color[]{new Color(0x38, 0xBD, 0xF8, 45), new Color(0x38, 0xBD, 0xF8, 0)}));
+            g2.setPaint(new RadialGradientPaint(new Point2D.Float(w, h), raio,
+                new float[]{0f, 1f}, new Color[]{new Color(0x25, 0x63, 0xEB, 110), new Color(0x25, 0x63, 0xEB, 0)}));
             g2.fillRect(0, 0, w, h);
         }
         g2.dispose();
