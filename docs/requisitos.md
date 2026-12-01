@@ -2,7 +2,7 @@
 
 **UFPB – Campus IV | APS 2026.2 | Professor Dr. Dorgival Netto**  
 **Tema atribuído:** Sistema de Gestão de Estoque e Vendas  
-**Integrantes:** Anna Karolina, Awanna Costa, Cynthia Souza
+**Integrantes:**  Anna Karolina, Awanna Costa, Caio e Cynthia Souza
 
 > **Proveniência e revisão:** os requisitos obrigatórios vêm de *Orientações Projeto APS 2026.2*, seção 3 e anexo **Grupo 12** na página 9. O professor indica **Toda Chick Bolsas & Cia.** (Notion de modelagem e protótipo Figma) como referência; dela foram aproveitados os perfis proprietária/atendente, o catálogo de bolsas e acessórios, o alerta de estoque baixo e o conjunto de telas. As escolhas detalhadas abaixo (políticas, limites, valores, modelo e interface) são **decisões propostas pela equipe**, a serem confrontadas com a modelagem de dados do Notion pela equipe. **Não se atribui à documentação Toda Chick nenhum requisito ainda não verificado.**
 
