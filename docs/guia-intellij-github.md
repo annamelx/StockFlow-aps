@@ -52,9 +52,9 @@ git config --global user.email "SEU EMAIL DE COMMITS"
 
 Se preferir interface gráfica, use **GitHub Desktop** ou a aba **Git** do IntelliJ para fazer commit e push depois de clonar o repositório.
 
-## 4. Colaboração dos quatros integrantes
+## 4. Colaboração dos quatro integrantes
 
--- No GitHub, abra **Settings → Collaborators → Add people** e convide Awanna (`awanna8`), Caio (`CaiioCesar`) e Cynthia (`CynthiaSouza`) por seus usuários do GitHub.
+- No GitHub, abra **Settings → Collaborators → Add people** e convide Awanna (`awanna8`), Caio (`CaiioCesar`) e Cynthia (`CynthiaSouza`) por seus usuários do GitHub.
 - Cada pessoa clona o repositório na própria máquina, cria uma branch para sua tarefa e faz commits claros com sua conta. Recomendações de branches: `feat/testes-vendas`, `docs/uml-requisitos`, `feat/relatorios`.
 - Para integrar as contribuições, abram Pull Requests, revisem alterações e executem os testes antes do merge.
 - Evitem inserir senhas, tokens, documentos pessoais ou arquivos `dados/*.csv` reais no Git.
