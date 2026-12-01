@@ -44,6 +44,7 @@ final class JanelaPrincipal extends JFrame {
         this.ctx = ctx;
         this.aoSair = aoSair;
         setDefaultCloseOperation(EXIT_ON_CLOSE);
+        setIconImages(Marca.iconesJanela());
         setContentPane(conteudo());
         setSize(1320, 840);
         setMinimumSize(new Dimension(1180, 720));
