@@ -200,13 +200,12 @@ Os resultados oficiais deverão ser capturados em `target/surefire-reports/`. Pa
 
 <div align="center">
 
-| Integrante | GitHub | E-mail acadêmico | Foto |
-|---|---|---|---|
-| **Anna Karolina** | *Adicionar perfil* | *Adicionar* | *Adicionar* |
-| **Awanna Costa** | *Adicionar perfil* | *Adicionar* | *Adicionar* |
-| **Cynthia Souza** | *Adicionar perfil* | *Adicionar* | *Adicionar* |
-| **Caio** | *Adicionar perfil* | *Adicionar* | *Adicionar* |
-
+| Foto | Integrante | GitHub | E-mail acadêmico |
+|:---:|---|---|---|
+| <img src="https://github.com/annamelx.png?size=80" width="56" alt="Anna Karolina"> | **Anna Karolina** | [@annamelx](https://github.com/annamelx) | [anna.gomes@dcx.ufpb.br](mailto:anna.gomes@dcx.ufpb.br) |
+| — | **Awanna Costa** | *Adicionar perfil* | *Adicionar* |
+| <img src="https://github.com/CynthiaSouza.png?size=80" width="56" alt="Cynthia Souza"> | **Cynthia Souza** | [@CynthiaSouza](https://github.com/CynthiaSouza) | [cynthia.souza@dcx.ufpb.br](mailto:cynthia.souza@dcx.ufpb.br) |
+| <img src="https://github.com/CaiioCesar.png?size=80" width="56" alt="Caio"> | **Caio** | [@CaiioCesar](https://github.com/CaiioCesar) | [caio.martins@dcx.ufpb.br](mailto:caio.martins@dcx.ufpb.br) |
 
 **Disciplina:** Análise e Projeto de Sistemas · **Professor:** Dr. Dorgival Netto  
 **Instituição:** Universidade Federal da Paraíba (UFPB), Campus IV
