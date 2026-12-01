@@ -32,6 +32,7 @@ public final class JanelaLogin extends JFrame {
         this.descontos = descontos;
         this.alerta = alerta;
         setDefaultCloseOperation(EXIT_ON_CLOSE);
+        setIconImages(Marca.iconesJanela());
         setContentPane(conteudo());
         setSize(980, 620);
         setMinimumSize(new Dimension(860, 560));
@@ -63,7 +64,7 @@ public final class JanelaLogin extends JFrame {
         f.setBorder(new CompoundBorder(new LineBorder(new Color(0x1E2A4A), 1, true), new EmptyBorder(34, 38, 30, 38)));
         f.setPreferredSize(new Dimension(420, 500));
 
-        JComponent icone = Marca.icone(48);
+        JComponent icone = Marca.icone(52);
         JLabel bem = Tema.titulo("Entrar no StockFlow");
         JLabel sub = Tema.subtitulo("Controle de estoque, vendas e devoluções");
         Tema.estilizarCampo(senha);
@@ -88,7 +89,6 @@ public final class JanelaLogin extends JFrame {
 
         for (JComponent c : new JComponent[]{icone, bem, sub, email, senha, entrar, demo})
             c.setAlignmentX(Component.LEFT_ALIGNMENT);
-        icone.setMaximumSize(new Dimension(48, 48));
         email.setMaximumSize(new Dimension(Integer.MAX_VALUE, 42));
         senha.setMaximumSize(new Dimension(Integer.MAX_VALUE, 42));
         demo.setMaximumSize(new Dimension(Integer.MAX_VALUE, 110));
